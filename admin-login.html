@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="admin.css">
+
+  <!-- ❌ If already logged in, skip login -->
+  <script>
+    if (localStorage.getItem("isAdminLoggedIn") === "true") {
+      window.location.href = "admin.html";
+    }
+  </script>
+</head>
+<body>
+
+  <nav>
+    <h1>Admin Login</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+    </ul>
+  </nav>
+
+  <section class="form-container">
+    <h2>Login as Admin</h2>
+
+    <form id="adminLoginForm">
+      <input type="text" id="adminUsername" placeholder="Admin Username" required>
+      <input type="password" id="adminPassword" placeholder="Admin Password" required>
+      <button type="submit">Login</button>
+    </form>
+
+    <p id="loginMsg"></p>
+  </section>
+
+  <script src="admin-login.js"></script>
+</body>
+</html>
